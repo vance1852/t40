@@ -1,0 +1,131 @@
+{
+  "routes": [
+    {
+      "vehicle_id": "V01",
+      "stops": [
+        {
+          "store_id": "S01",
+          "order_ids": [
+            "O01"
+          ],
+          "planned_arrival": 375,
+          "planned_departure": 395,
+          "late_minutes": 0
+        },
+        {
+          "store_id": "S05",
+          "order_ids": [
+            "O09"
+          ],
+          "planned_arrival": 435,
+          "planned_departure": 460,
+          "late_minutes": 0
+        },
+        {
+          "store_id": "S03",
+          "order_ids": [
+            "O05"
+          ],
+          "planned_arrival": 480,
+          "planned_departure": 510,
+          "late_minutes": 0
+        }
+      ],
+      "total_volume": 16,
+      "total_weight": 4000,
+      "departure_time": 360,
+      "return_time": 550,
+      "work_minutes": 190,
+      "loss": 3.375,
+      "explanation": "车辆冷链1号[V01] | 温区:frozen | 装载:16.0m³/20m³ | 载重:4000kg/5000kg | 路线:朝阳店→大兴店→通州店 | 工时:190分钟/480分钟",
+      "affected": false
+    },
+    {
+      "vehicle_id": "V02",
+      "stops": [
+        {
+          "store_id": "S01",
+          "order_ids": [
+            "O02"
+          ],
+          "planned_arrival": 375,
+          "planned_departure": 395,
+          "late_minutes": 0
+        },
+        {
+          "store_id": "S03",
+          "order_ids": [
+            "O06"
+          ],
+          "planned_arrival": 430,
+          "planned_departure": 460,
+          "late_minutes": 0
+        },
+        {
+          "store_id": "S05",
+          "order_ids": [
+            "O10"
+          ],
+          "planned_arrival": 480,
+          "planned_departure": 505,
+          "late_minutes": 0
+        },
+        {
+          "store_id": "S04",
+          "order_ids": [
+            "O07"
+          ],
+          "planned_arrival": 535,
+          "planned_departure": 555,
+          "late_minutes": 0
+        }
+      ],
+      "total_volume": 22,
+      "total_weight": 5400,
+      "departure_time": 360,
+      "return_time": 580,
+      "work_minutes": 220,
+      "loss": 4.458333333333333,
+      "explanation": "车辆冷链2号[V02] | (重排受影响) | 温区:chilled | 装载:22.0m³/25m³ | 载重:5400kg/6000kg | 路线:朝阳店→通州店→大兴店→丰台店 | 工时:220分钟/480分钟",
+      "affected": true
+    },
+    {
+      "vehicle_id": "V04",
+      "stops": [
+        {
+          "store_id": "S02",
+          "order_ids": [
+            "O03"
+          ],
+          "planned_arrival": 840,
+          "planned_departure": 865,
+          "late_minutes": 0
+        }
+      ],
+      "total_volume": 4,
+      "total_weight": 900,
+      "departure_time": 825,
+      "return_time": 880,
+      "work_minutes": 55,
+      "loss": 0.5,
+      "explanation": "车辆冷链4号[V04] | 温区:chilled | 装载:4.0m³/20m³ | 载重:900kg/5000kg | 路线:海淀店 | 工时:55分钟/480分钟",
+      "affected": false
+    }
+  ],
+  "undeliverable": [
+    {
+      "order_id": "O11",
+      "reason": "重排后仍无法配送"
+    },
+    {
+      "order_id": "O04",
+      "reason": "重排后仍无法配送"
+    }
+  ],
+  "meta": {
+    "algorithm": "reschedule",
+    "affected_vehicles": [
+      "V02"
+    ]
+  }
+}
